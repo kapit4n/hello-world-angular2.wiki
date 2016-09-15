@@ -1,0 +1,4 @@
+Welcome to the hello-world-angular2 wiki!
+* This project is to apply and practice angular 2 in a real project
+Pages to develop
+1. link:URL_to_wiki[Login Page]
